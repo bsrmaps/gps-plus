@@ -1,0 +1,11 @@
+{
+  "name": "GPS Plus",
+  "description": "Mobil Cihazlarınız için Konum Belirleme Uygulaması",
+  "developer": "BSR Maps",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
